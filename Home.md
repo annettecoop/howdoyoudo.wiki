@@ -149,6 +149,12 @@ If you don’t check in, the room is freed up on the system, so someone else mig
 
 
 
+## How do you book in visitors?
+
+Email your guests' names, company and time expected to 1angelsquarereception@co-operative.coop
+
+
+
 ## How do you book business travel?
 
 You need to book hotels, rail and air travel through Clarity Travel Management (CTM). Go to the business travel link in the Business Tools menu (right hand of the page). 
@@ -235,6 +241,12 @@ You can find all these on the Policy statements on the intranet:
 ## How do you know what's happening at the Co­op?
 
 Look out for '1 Angel Square Update' – a weekly email that let's everyone know what's happening in the building and nearby. 
+
+
+
+## How do you learn about employee benefits?
+
+Employee benefit details can be found [coopmybenefits.co.uk](https://coopmybenefits.co.uk/)
 
 
 
