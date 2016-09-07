@@ -24,7 +24,7 @@ Or come downstairs to the coffee shop (ground floor by the shop or the 8th Floor
 
 Lifts DEFG – Basically, stick to these. They go to all 14 floors.
 
-Lifts ABC, HIJ – These only go to floor 10. And on floors 9 and 10, they open onto the service corridor behind the lift, not the main landing area. This is weird. You will probably get caught out by this at some point.
+Lifts ABC, HIJ – Most of these only go to floor 8. The one that does go to floors 9 and 10, opens onto the service corridor behind the lift, not the main landing area. This is weird - and you won't know where you are.
 
 Limited access – some floors (HR, Executive and Legal) have confidential work happening. Check the signs on the side of the lockers when you get out of the lift.
 
