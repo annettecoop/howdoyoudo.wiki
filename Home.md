@@ -164,10 +164,12 @@ This is how you get your Co-op email/calendar/contacts into Apple Mail on OS X. 
 Go to System Preferences -> Internet Accounts -> Exchange.
 
 Enter your details: 
-https://dl.dropboxusercontent.com/s/3f16sb62kvv4ljr/2016-02-01%20at%2014.01.png
+
+![](https://84ba166c-a-e3dd1565-s-sites.googlegroups.com/a/coopdigital.co.uk/howdoyoudo/home/coop-email-to-apple1.jpg?attachauth=ANoY7coyu2sNQcSkyhxdORxKTIeGZ1GfeMoiYnx11GPp2xaKjKg-8TdlWIqloJUYrSrGzz62pBCPVpYlDGEHJGkzTzOdCyqD9Ud2yclLGnezasQRHQNbfjISbz-gKtmKArLOmDLpkTAltGc2DlfPNdSNrCSzOZp3MKGeOjhVEn_J6wwTgq66VDzuxfskv7MQTG_UA_zh5EvM8jyUUQNRy6JzP4xeeNws-_v7dBZ330zef98noT_fSQU%3D&attredirects=0)
 
 Hit 'sign in'. It'll fail. Then enter the following details:
-https://dl.dropboxusercontent.com/s/3ig5w4daaeiifad/2016-02-01%20at%2014.03.png
+
+https://84ba166c-a-e3dd1565-s-sites.googlegroups.com/a/coopdigital.co.uk/howdoyoudo/home/coop-email-to-apple2.jpg?attachauth=ANoY7crbZC8ZIf5DL7Wfat0_nvcV3BvtHI4fgllvHhp-fBClsLCfPIQqJKBYPq0GSC3IriaaBykZ7lFDj1bQCM7SDRsbiHQfb0tRzdp5FTviF_zx70jwdAjiKpGhOEnV0hhFqx6UOixXavnHMBz5XLyTlVg5wA8XqEfwAVb7qnRQ65EONC6xEO1NTMmxSM5Xi1bP80Nvu_NCOql2bjEJqOUEyZ6MRkaGemd9SzAwA9wsGWYfYKNf9vw%3D&attredirects=0
 
 The internal/external addresses are:
 https://web.mail.co-operative.coop/ews/exchange.asmx
