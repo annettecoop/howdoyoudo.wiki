@@ -169,7 +169,7 @@ Enter your details:
 
 Hit 'sign in'. It'll fail. Then enter the following details:
 
-![]https://84ba166c-a-e3dd1565-s-sites.googlegroups.com/a/coopdigital.co.uk/howdoyoudo/home/coop-email-to-apple2.jpg?attachauth=ANoY7crbZC8ZIf5DL7Wfat0_nvcV3BvtHI4fgllvHhp-fBClsLCfPIQqJKBYPq0GSC3IriaaBykZ7lFDj1bQCM7SDRsbiHQfb0tRzdp5FTviF_zx70jwdAjiKpGhOEnV0hhFqx6UOixXavnHMBz5XLyTlVg5wA8XqEfwAVb7qnRQ65EONC6xEO1NTMmxSM5Xi1bP80Nvu_NCOql2bjEJqOUEyZ6MRkaGemd9SzAwA9wsGWYfYKNf9vw%3D&attredirects=0
+![](https://84ba166c-a-e3dd1565-s-sites.googlegroups.com/a/coopdigital.co.uk/howdoyoudo/home/coop-email-to-apple2.jpg?attachauth=ANoY7cpKBINk6qRFVE3-QHIoTcM05DUc4DlzgSLnq2qtVueR2RhF-Lbwch7tubY2_hGkD1dx6NVYWXQv2UrS28Kjak0dmqHFWtX9M4jVwCX7qFK22tThasmi8uX65-G2P3Hf-6II2DLYF4-qGIVj-Fix-6awO2IuoNepzityU6m6vuzyzas-5baiFMGJUaF4_kN7IVbyRG3h0GcB4fPma49OcaVokJKixluGyk-jShnPqvHdK3-Ks8Q%3D&attredirects=0)
 
 The internal/external addresses are:
 https://web.mail.co-operative.coop/ews/exchange.asmx
