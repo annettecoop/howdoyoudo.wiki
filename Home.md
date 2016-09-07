@@ -6,7 +6,9 @@ It's very much a work in progress so it would be really helpful if you can add o
 
 
 
+
 **Content headings with anchors**
+
 
 
 
@@ -44,11 +46,14 @@ You can also photocopy, scan and email stuff.
 Make sure you swipe your pass to log out afterwards.
 Print is not dead.
 
+
+
 ## How do you get on the network?
 
 Your user name and password will be set up when you arrive.
 Your account will include a work email and calendar.
 You can access it from anywhere: https://web.mail.co­operative.coop/owa
+
 
 
 ## How do you use the phone?
@@ -60,6 +65,7 @@ Or dial 9 for an outside line.
 Follow the instructions to set up voicemail (if you want to use it). Improve this page
 
 
+
 ## How do you make conference calls?
 
 You need a conference call account.
@@ -69,10 +75,12 @@ Go to the intranet and choose 'online ordering' from the right hand Business Too
 Once you have an account, it will tell you the best numbers to call (depending on whether you're home, in the office, or on mobile).
 
 
+
 ## How do you find contact details?
 
 Try this: http://coop-rolodex.herokuapp.com (u=coopdigital pass=notforsharing). 
 For other people, use ‘People search’ on the intranet (left side of screen).
+
 
 
 ## How do you get stationery?
@@ -83,10 +91,12 @@ The cost goes on your team’s budget.
 The things go in your team’s storage space.
 
 
+
 ## How do you work from home?
 
 Flexible working is encouraged. Every case is different.
 Talk to your line manager about it.
+
 
 
 ## How do you keep working if the building is shut?
@@ -94,6 +104,7 @@ Talk to your line manager about it.
 We have a business continuity plan if something big happens. You’ll get a call or text to tell you the building is shut.
 Make sure your line manager has your contact details.
 They’ll tell you what to do.
+
 
 
 ## How do you work late/early?
@@ -104,9 +115,11 @@ There are people on reception from 6am to 9.30pm to let you in the main entrance
 If you cycle, the side security lodge is the best entrance from 6am to 8pm.
 
 
+
 ## How do you dress for work?
 
 Dress for the day you're having. 
+
 
 
 ## How do you book a meeting room?
@@ -125,6 +138,7 @@ If you're not, then do this:
 Call 0161 201 8801 - The room booking hotline!
 
 
+
 ## How do you check into a meeting room?
 
 Use the panel outside the meeting room.
@@ -133,11 +147,13 @@ The screen turns red once you’re checked in.
 If you don’t check in, the room is freed up on the system, so someone else might come in.
 
 
+
 ## How do you book business travel?
 
 You need to book hotels, rail and air travel through Clarity Travel Management (CTM). Go to the business travel link in the Business Tools menu (right hand of the page). 
 
 You'll need your employee ID and cost centre to register - get it from your line manager.
+
 
 
 ## How do you set up Coop email in Apple mail?
@@ -157,10 +173,13 @@ https://web.mail.co-operative.coop/ews/exchange.asmx
 
 And your username is cAsE SenSiTiVE.
 
-How do you stay healthy and safe?
+
+
+## How do you stay healthy and safe?
 
 If you want to, you can check our health and safety manuals on the intranet (right hand of homepage).
 You’ll also find details of first aiders in the quick links section.
+
 
 
 ## How do you react to a fire alarm?
@@ -172,14 +191,14 @@ If it carries on, you need to evacuate the building. See H ow do you escape a fi
 
 ## How do you escape a fire?
 
-If you discover a fire –
+**If you discover a fire –**
 
 Break the glass on the red alarm.
 Go to the nearest fire exit.
 Bring any visitors with you.
 Go to the assembly point – front of Angel Square near Miller Street.
 
-If you hear the fire alarm –
+**If you hear the fire alarm –**
 
 If you hear continuous ringing, go to the nearest fire exit.
 Head to the assembly point – front of Angel Square near Miller Street.
@@ -187,14 +206,14 @@ If a door doesn’t open, break the glass on the green box next to it.
 Follow advice of fire wardens (people in yellow waistcoats).
 If you have a personal evacuation plan or need support leaving the floor, go to the refuge area next to the lifts and you’ll be evacuated using the fire lift.
 
-What NOT to do:
+**What NOT to do:**
 
 Don’t stop to get personal belongings.
 Don’t use the lifts.
 Don’t re­enter the building until you’re told it’s OK.
 Don’t use fire­fighting equipment unless you need it to get out of the building.
 
-Once you’re outside
+**Once you’re outside**
 
 Stand in floor groups at the assembly point.
 Wait for fire wardens to give the all ­clear.
@@ -203,14 +222,17 @@ Ask visitors to stay with you.
 Contractors should check in with the Third Party Building Response Person (ask your main contact).
 
 
+
 ## How do you read policies in full?
 
 You can find all these on the Policy statements on the intranet:
 
 
+
 ## How do you know what's happening at the Co­op?
 
 Look out for '1 Angel Square Update' – a weekly email that let's everyone know what's happening in the building and nearby. 
+
 
 
 ## How do you learn about the Co­op?
@@ -226,6 +248,7 @@ http://www.bbc.co.uk/news/business-25001444
 
 National Co­operative Archive
 http://www.archive.coop
+
 
 
 ## How do you get to know Manchester?
